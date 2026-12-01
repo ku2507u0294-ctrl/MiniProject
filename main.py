@@ -6,7 +6,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from model import model_manager
-from assets import router as assets_router
+from model import create_demo_dataset, model_manager
 
 
 @asynccontextmanager
