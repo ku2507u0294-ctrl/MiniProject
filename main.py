@@ -5,8 +5,8 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.core.model import model_manager
-from app.routers.assets import router as assets_router
+from model import model_manager
+from assets import router as assets_router
 
 
 @asynccontextmanager
